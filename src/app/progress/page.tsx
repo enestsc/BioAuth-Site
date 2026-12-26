@@ -7,7 +7,7 @@ import { BacklogSnapshots } from "@/components/BacklogSnapshots";
 import { ReportPreview } from "@/components/ReportPreview";
 import { PageIntro, SectionHeading } from "@/components/ProjectUI";
 import backlog from "@/data/backlog.json";
-import { milestones, project } from "@/lib/project";
+import { milestones } from "@/lib/project";
 
 export const metadata: Metadata = { title: "Milestones & Backlog" };
 
@@ -19,8 +19,8 @@ export default async function ProgressPage() {
     <PageIntro number="03" label="PROJECT PROGRESS" title="From design to evidence.">Group 1&apos;s course milestones, shared project backlog and dated planning documents. Follow the work from design decisions to verified results.</PageIntro>
     <section className="content-section full-timeline">
       <SectionHeading number="01" label="COURSE MILESTONES" title="The delivery timeline." description="Key deliverables for CMPE 492, Fall 2026–2027. The January presentation date will be announced." />
-      <div className="schedule-list">{milestones.map((item, i) => <article className="schedule-row" key={item.iso}>
-        <time dateTime={item.iso}>{item.date}</time><div><h3>{item.label}</h3><p>{item.detail}</p>{i === 0 && <ReportPreview href={project.report} title="Low-Level Design Report" description="CMPE 492 · Version 1.0 · 16 October 2026" className="text-link">Open report <Eye size={13} /></ReportPreview>}</div><span className={item.available ? "status-tag available" : "status-tag"}>{item.available ? "Report available" : i === 1 ? "Next milestone" : "Scheduled"}</span>
+      <div className="schedule-list">{milestones.map((item) => <article className="schedule-row" key={item.iso}>
+        <time dateTime={item.iso}>{item.date}</time><div><h3>{item.label}</h3><p>{item.detail}</p>{item.href && <ReportPreview href={item.href} title={item.label} description={`CMPE 492 · ${item.date}`} className="text-link">Open report <Eye size={13} /></ReportPreview>}</div><span className={item.available ? "status-tag available" : "status-tag"}>{item.status}</span>
       </article>)}</div>
     </section>
     <section className="content-section" id="backlog">

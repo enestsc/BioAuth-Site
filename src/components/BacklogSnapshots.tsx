@@ -57,7 +57,10 @@ export function BacklogSnapshots({ initialNow }: { initialNow: number }) {
         <ReportPreview href={backlog.original} title="BioAuth TODO and Backlog" description="CMPE 492 · Group 1 · Version 1 · 15 October 2026" className="text-link">View document <Eye size={15} /></ReportPreview>
       </> : selectedIndex === 1 ? <>
         <h3>Team implementation plan</h3><p>A shared roadmap for system development, integration and evaluation. Updated 18 October 2026.</p>
-        <div className="backlog-download-links"><ReportPreview href={backlog.pdf} title="BioAuth Project Backlog" description="CMPE 492 · Group 1 · 18 October 2026" className="text-link">View document <Eye size={15} /></ReportPreview><ReportPreview href={backlog.csv} title="BioAuth Task List" description="CMPE 492 · Group 1 · 30 work items · 18 October 2026" className="text-link">View task list <Eye size={15} /></ReportPreview></div>
+        <div className="backlog-download-links"><ReportPreview href={backlog.planning} title="BioAuth Project Backlog" description="CMPE 492 · Group 1 · 18 October 2026" className="text-link">View document <Eye size={15} /></ReportPreview><ReportPreview href={backlog.planningCsv} title="BioAuth Task List" description="CMPE 492 · Group 1 · 30 work items · 18 October 2026" className="text-link">View task list <Eye size={15} /></ReportPreview></div>
+      </> : selectedIndex === 3 ? <>
+        <h3>Final backlog</h3><p>The thirty work items with their final status and the evidence for each. 31 December 2026.</p>
+        <div className="backlog-download-links"><ReportPreview href={backlog.pdf} title="BioAuth Final Backlog" description="CMPE 492 · Group 1 · 31 December 2026" className="text-link">View document <Eye size={15} /></ReportPreview><ReportPreview href={backlog.csv} title="BioAuth Final Task List" description="CMPE 492 · Group 1 · 30 work items · 31 December 2026" className="text-link">View task list <Eye size={15} /></ReportPreview></div>
       </> : <>
         <h3>Coming soon</h3><p>The backlog document for this milestone will be available here.</p>
       </>}

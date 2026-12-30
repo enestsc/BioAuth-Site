@@ -4,7 +4,7 @@ export const project = {
   designV1: "/reports/bioauth-low-level-design-v1.pdf",
   designV2: "/reports/bioauth-low-level-design-v2.pdf",
   term: "Fall 2026–2027",
-  updated: "26 December 2026",
+  updated: "30 December 2026",
 };
 
 export const team = [
@@ -23,7 +23,7 @@ export const milestones = [
 ];
 
 export const documents = [
-  { title: "Final Report", version: "Final delivery", date: "December 2026", description: "The implemented system, its verification, limitations and future work.", href: project.report, status: "Available", course: "CMPE 492", type: "PDF · 24 pages" },
+  { title: "Final Report", version: "Final delivery", date: "December 2026", description: "The implemented system, its verification, limitations and future work.", href: project.report, status: "Available", course: "CMPE 492", type: "PDF · 39 pages" },
   { title: "Low-Level Design Report", version: "Version 1.0", date: "16 October 2026", description: "Architecture, evidence contracts, fusion policies and the implementation plan.", href: project.designV1, status: "Available", course: "CMPE 492", type: "PDF" },
   { title: "Low-Level Design Report", version: "Version 2", date: "23 October 2026", description: "Design revision following supervisor feedback.", href: project.designV2, status: "Available", course: "CMPE 492", type: "PDF" },
   { title: "Test Plan Report", version: "Testing", date: "November 2026", description: "Test cases, evaluation protocol, responsibilities and testing environment.", href: null, status: "Prepared", course: "CMPE 492", type: "PDF" },

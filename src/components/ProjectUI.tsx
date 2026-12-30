@@ -22,7 +22,7 @@ export function TeamGrid() {
 }
 
 export function ResearchNote() {
-  return <aside className="research-note"><span className="note-symbol">i</span><p><strong>Academic research project.</strong> This website presents the system and its course deliverables. The interactive console uses simulated data and is separate from the implemented mobile application.</p><Link href="/benchmarks">Evaluation plan <ArrowUpRight size={15} /></Link></aside>;
+  return <aside className="research-note"><span className="note-symbol">i</span><p><strong>Academic research project.</strong> This website presents the system and its course deliverables. The demo page walks through the mobile application with screenshots; it does not run biometric analysis.</p><Link href="/benchmarks">Evaluation plan <ArrowUpRight size={15} /></Link></aside>;
 }
 
 export function ReportCallout() {
